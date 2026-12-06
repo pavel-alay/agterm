@@ -2,7 +2,7 @@ name: build
 
 on:
   push:
-    branches: [master]
+    branches: [master, ci-failed-page-keys, ci-failed-page-keys-control]
   pull_request:
     branches: [master]
 
